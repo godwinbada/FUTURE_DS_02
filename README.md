@@ -3,7 +3,7 @@
 An interactive 3-page Power BI report analyzing subscriber churn, Monthly Recurring Revenue (MRR) loss, customer survival over time, and retention levers across 7,043 telecom customers.
 
 **Author:** Kodjo Godwin BADA  
-**Links:** [LinkedIn](https://www.linkedin.com/in/kodjo-godwin-bada-323451321/) | [GitHub](https://github.com/godwinbada)
+**Links:** [LinkedIn](https://www.linkedin.com/in/kodjo-godwin-bada-323451321/) | [GitHub](https://github.com/godwinbada) [Kaggle DataSet Used](https://www.kaggle.com/datasets/mushfiqurtalha/customer-churn-dataset-cleaned-csv)
 
 ---
 
@@ -15,11 +15,23 @@ In subscription businesses, losing a few high-paying accounts hurts revenue far 
 - At what point in a customer's lifecycle are they most likely to cancel?
 - Which active subscribers should the retention team contact first?
 
+  <img width="981" height="546" alt="Capture d&#39;écran 2026-11-30 104038" src="https://github.com/user-attachments/assets/42740e24-4b3c-4550-995e-44daa0093bfe" />
+
+ 
+<img width="978" height="546" alt="Capture d&#39;écran 2026-11-30 104100" src="https://github.com/user-attachments/assets/675adc82-9deb-49ed-b3f8-45f22d5069b2" />
+
+<img width="978" height="546" alt="Capture d&#39;écran 2026-11-30 104141" src="https://github.com/user-attachments/assets/463a8e6a-0614-496f-9ac3-4e90d1262635" />
+
+
+
+
 ---
 
 ## Data Model
 
 Instead of building visuals directly on a flat 21-column CSV, I cleaned the data in Power Query and structured it into a **Star Schema**:
+
+<img width="935" height="549" alt="Capture d&#39;écran 2026-11-30 104444" src="https://github.com/user-attachments/assets/3800f672-57b1-4a7a-83a7-635107f9f424" />
 
 - **`Fact_Customers` (7,043 rows):** Customer ID, tenure, monthly charges, total charges, churn flag, and a calculated `SupportAddonCount` column (counting how many of the 4 security/support add-ons each subscriber uses).
 - **`Dim_Contract`:** Contract length (`Month-to-month`, `One year`, `Two year`), payment method, and paperless billing.
@@ -27,6 +39,9 @@ Instead of building visuals directly on a flat 21-column CSV, I cleaned the data
 - **`Dim_Demographics`:** Gender, senior citizen status, partner, and dependents.
 - **`Dim_TenureCohort`:** Custom tenure brackets (`0–6 Months`, `6–12 Months`, `12–24 Months`, `24–48 Months`, `48–72 Months`) sorted chronologically.
 - **`_Measures`:** Explicit DAX measures for customer churn, MRR churn, ARPU, median tenure, and active survival curves.
+
+
+<img width="279" height="354" alt="Capture d&#39;écran 2026-11-30 104649" src="https://github.com/user-attachments/assets/b1ff3b0f-7545-44b8-9b9e-c58c2b5517fe" />
 
 ---
 
