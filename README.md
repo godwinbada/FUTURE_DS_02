@@ -21,7 +21,8 @@ In subscription businesses, losing a few high-paying accounts hurts revenue far 
 <img width="978" height="546" alt="Capture d&#39;écran 2026-11-30 104100" src="https://github.com/user-attachments/assets/675adc82-9deb-49ed-b3f8-45f22d5069b2" />
 
 
-<img width="978" height="546" alt="Capture d&#39;écran 2026-11-30 104141" src="https://github.com/user-attachments/assets/463a8e6a-0614-496f-9ac3-4e90d1262635" />
+<img width="979" height="543" alt="Capture d&#39;écran 2026-11-30 110436" src="https://github.com/user-attachments/assets/c0729b82-8475-435b-84a0-30a0330ec25f" />
+
 
 
 
