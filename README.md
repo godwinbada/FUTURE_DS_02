@@ -3,7 +3,7 @@
 An interactive 3-page Power BI report analyzing subscriber churn, Monthly Recurring Revenue (MRR) loss, customer survival over time, and retention levers across 7,043 telecom customers.
 
 **Author:** Kodjo Godwin BADA  
-**Links:** [LinkedIn](https://www.linkedin.com/in/kodjo-godwin-bada-323451321/) | [GitHub](https://github.com/godwinbada) [Kaggle DataSet Used](https://www.kaggle.com/datasets/mushfiqurtalha/customer-churn-dataset-cleaned-csv)
+**Links:** [LinkedIn](https://www.linkedin.com/in/kodjo-godwin-bada-323451321/) | [GitHub](https://github.com/godwinbada) | [Kaggle DataSet Used](https://www.kaggle.com/datasets/mushfiqurtalha/customer-churn-dataset-cleaned-csv)
 
 ---
 
