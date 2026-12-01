@@ -15,13 +15,13 @@ In subscription businesses, losing a few high-paying accounts hurts revenue far 
 - At what point in a customer's lifecycle are they most likely to cancel?
 - Which active subscribers should the retention team contact first?
 
-  <img width="981" height="546" alt="Capture d&#39;écran 2026-11-30 104038" src="https://github.com/user-attachments/assets/42740e24-4b3c-4550-995e-44daa0093bfe" />
+
+<img width="990" height="549" alt="Capture d&#39;écran 2026-12-01 001016" src="https://github.com/user-attachments/assets/fcb56170-bfa2-4ab4-aa8c-64c6bb233701" />
+<img width="980" height="546" alt="Capture d&#39;écran 2026-12-01 001047" src="https://github.com/user-attachments/assets/5fa0f226-dee2-42e7-a82a-67d0a9f46772" />
+<img width="979" height="549" alt="Capture d&#39;écran 2026-12-01 001118" src="https://github.com/user-attachments/assets/31c1bcac-3d53-488f-81df-705ba1b4a94b" />
 
 
-<img width="978" height="546" alt="Capture d&#39;écran 2026-11-30 104100" src="https://github.com/user-attachments/assets/675adc82-9deb-49ed-b3f8-45f22d5069b2" />
 
-
-<img width="979" height="543" alt="Capture d&#39;écran 2026-11-30 110436" src="https://github.com/user-attachments/assets/c0729b82-8475-435b-84a0-30a0330ec25f" />
 
 
 
